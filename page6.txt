@@ -1,0 +1,80 @@
+[globalsetup]
+# 0-100
+ledbright = [10]
+
+# 0-100
+screenbright = [80]
+
+# on / off
+midithrough = [off]
+
+# on / off
+# Selecting black or white fonts according to the wallpaper background
+dark_fonts = [off]
+
+# 123 / abc3 / abc4 / abc5 / abc8
+# Setting 123 is to display the PC as a numerical value
+# abc3 means PC display as 1A,1B,1C,2A... abc5 means 1A,1B,1C,1D,1E,2A...
+display_number_ABC = [abc3]
+
+# 0 / 1
+# set to 1 so that the displayed PC number starting from 1 (PC value +1)
+# set to 0 so that the displayed PC number starting from 0 (actual PC value)
+display_pc_offset = [1]
+
+# 0 / 1
+# set to 0 so that when abcX display selected above, start from 0A,0B,0C...
+# set to 1 so that when abcX display selected above, start from 1A,1B,1C...
+display_bank_offset = [1]
+
+# wp1 / wp2 / wp3
+wallpaper = [looper]
+
+# 1 / 1.5 / 2 / 2.5
+# long press time in second
+long_press_timing = [1]
+
+
+[PAGE]
+# Page 6: MIDI channel 7
+# Change the "NAME" below in uppercase letters <= 4 characters
+page_name = [CH07]
+
+[key0]
+# Physical button: 1, back-left
+# Short: Undo
+# Long: Clear lane
+keytimes = [1]
+ledmode = [normal]
+ledcolor1 = [0x0000ff][0x0000ff][0x0000ff]
+short_up1 = [7][CC][22][127]
+long1 = [7][CC][23][127]
+
+[key1]
+# Physical button: 2, back-right
+# Short: Stop lane
+# Long: RESERVED by NANO 4 for page/bank increment
+keytimes = [1]
+ledmode = [normal]
+ledcolor1 = [0x0000ff][0x0000ff][0x0000ff]
+short_up1 = [7][CC][25][127]
+
+[key2]
+# Physical button: A, front-left primary action
+# Short: REC/PLY / overdub / commit loop
+# Long: Toggle monitoring
+# Note: short action is on short release so long-press should not fire REC/PLY first.
+keytimes = [1]
+ledmode = [normal]
+ledcolor1 = [0x0000ff][0x0000ff][0x0000ff]
+short_up1 = [7][CC][20][127]
+long1 = [7][CC][21][127]
+
+[key3]
+# Physical button: B, front-right
+# Short: Play lane
+# Long: RESERVED by NANO 4 for page/bank decrement
+keytimes = [1]
+ledmode = [normal]
+ledcolor1 = [0x0000ff][0x0000ff][0x0000ff]
+short_up1 = [7][CC][24][127]
