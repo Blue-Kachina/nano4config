@@ -27,7 +27,7 @@ display_pc_offset = [1]
 # set to 1 so that when abcX display selected above, start from 1A,1B,1C...
 display_bank_offset = [1]
 
-# wp1 / wp2 / wp3
+# wp1 / wp2 / wp3 / looper
 wallpaper = [looper]
 
 # 1 / 1.5 / 2 / 2.5
